@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Task 5</title>
+</head>
+<body>
+	<p id="p1">Hello World</p>
+	<button onclick="f5()">Convert to Array</button>
+	<p id="p2"></p>
+	<script type="text/javascript">
+		function f5(){
+			let str = document.getElementById("p1").innerHTML;
+			let arr = str.split("");
+			document.getElementById("p2").innerHTML = arr;
+		}
+	</script>
+</body>
+</html>
